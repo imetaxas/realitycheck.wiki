@@ -15,7 +15,7 @@ New Feature Ideas
     List<T> sortedExpected = ordering.sortedCopy(expected);
 
     assertThat(sortedActuals, is(sortedExpected));
-}`
+`}`
 
 
 

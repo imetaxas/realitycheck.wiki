@@ -17,6 +17,8 @@ New Feature Ideas
     assertThat(sortedActuals, is(sortedExpected));
 `}`
 
+### Iterables
+
 ### POJO assertions
 
 ### JSON assertions

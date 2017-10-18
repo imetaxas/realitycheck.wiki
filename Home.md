@@ -2,7 +2,7 @@ Welcome to the Reality Check wiki!
 
 New Feature Ideas
 
-- ### assertCollections
+### assertCollections
 
 `import com.google.common.collect.Ordering;`
 
@@ -16,6 +16,16 @@ New Feature Ideas
 
     assertThat(sortedActuals, is(sortedExpected));
 `}`
+
+### POJO assertions
+
+### JSON assertions
+
+### java.util.Optional matchers
+
+### Future matchers
+
+
 
 
 

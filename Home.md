@@ -3,6 +3,7 @@ Welcome to the Reality Check wiki!
 New Feature Ideas
 
 ### assertCollections
+* https://github.com/jdereg/java-util/blob/master/src/test/java/com/cedarsoftware/util/TestDeepEquals.java
 
 `import com.google.common.collect.Ordering;`
 

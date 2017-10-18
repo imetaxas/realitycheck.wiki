@@ -22,6 +22,7 @@ New Feature Ideas
 ### POJO assertions
 
 ### JSON assertions
+* Check the https://github.com/FasterXML/jackson
 
 ### java.util.Optional matchers
 

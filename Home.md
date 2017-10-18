@@ -17,6 +17,12 @@ New Feature Ideas
     assertThat(sortedActuals, is(sortedExpected));
 `}`
 
+### DeepDifference - Deep & Shallow copies
+* https://github.com/jdereg/java-util 
+
+### Date assertions
+* https://github.com/jdereg/java-util 
+
 ### Iterables
 
 ### POJO assertions

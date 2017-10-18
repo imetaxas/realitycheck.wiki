@@ -26,6 +26,7 @@ New Feature Ideas
 ### Iterables
 
 ### POJO assertions
+* Test POJO Equals: https://github.com/jdereg/java-util/blob/master/src/test/java/com/cedarsoftware/util/TestDeepEquals.java
 
 ### JSON assertions
 * Check the https://github.com/FasterXML/jackson

@@ -2,7 +2,7 @@ Welcome to the Reality Check wiki!
 
 New Feature Ideas
 
-- # assertCollections
+- ### assertCollections
 
 `import com.google.common.collect.Ordering;`
 `public static <T> void assertCollections(Collection<?> actual, Collection<T> expected) {`

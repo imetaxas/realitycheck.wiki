@@ -27,6 +27,14 @@ New Feature Ideas
 
 ### Future matchers
 
+### REST
+
+
+***
+
+_References_:
+This has more ideas than REST practices
+https://blog.philipphauer.de/testing-restful-services-java-best-practices/
 
 
 

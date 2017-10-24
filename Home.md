@@ -33,6 +33,7 @@ New Feature Ideas
 * Check the https://github.com/FasterXML/jackson
 
 ### java.util.Optional matchers
+* https://github.com/unruly/java-8-matchers
 
 ### Future matchers
 

@@ -34,6 +34,7 @@ http://www.baeldung.com/google-truth
 
 ### JSON assertions
 * Check the https://github.com/FasterXML/jackson
+* http://www.baeldung.com/jsonassert
 
 ### java.util.Optional matchers
 * https://github.com/unruly/java-8-matchers

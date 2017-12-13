@@ -2,6 +2,9 @@ Welcome to the Reality Check wiki!
 
 New Feature Ideas
 
+###
+http://www.baeldung.com/google-truth
+
 ### assertCollections
 * https://github.com/jdereg/java-util/blob/master/src/test/java/com/cedarsoftware/util/TestDeepEquals.java
 
